@@ -1,0 +1,321 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Divyansh Chugh | Portfolio</title>
+  <meta name="description" content="Portfolio of Divyansh Chugh, Computer Science student focused on software development, data analytics, and practical product building." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="particles-bg"></canvas>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="page-glow glow-left"></div>
+  <div class="page-glow glow-right"></div>
+
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a href="#home" class="brand" aria-label="Divyansh Chugh home">
+        <span class="brand-mark">DC</span>
+        <span class="brand-text">
+          <strong>Divyansh Chugh</strong>
+          <small>Software + Data</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy hero-copy-enter">
+          <h1>Divyansh Chugh</h1>
+          <p class="hero-role">Software Engineer · Data Analyst · AI Builder</p>
+          <p class="hero-summary">
+            B.Tech Computer Science student at Dronacharya College of Engineering.
+            I build intelligent systems — from SAP ERP analytics pipelines to
+            real-time browser-based AI applications.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View Projects</a>
+            <a class="button button-secondary" href="https://github.com/divyanshchugh5" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="button button-secondary" href="assets/Divyansh_Chugh_Resume.pdf" target="_blank" rel="noreferrer">Resume ↗</a>
+          </div>
+        </div>
+
+        <div class="hero-visual hero-visual-enter">
+          <div class="spline-shell">
+            <div class="hero-photo-wrap">
+              <img src="assets/Divyansh_Chugh_Photo.png" alt="Divyansh Chugh" class="hero-photo">
+              <div class="hero-photo-fade"></div>
+              <div class="badge badge-top"><span>CGPA</span><strong>8.7/10</strong></div>
+              <div class="badge badge-bottom"><span>STACK</span><strong>AI + Data</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <article class="content-card reveal">
+          <p class="section-number">01</p>
+          <h2>About Me</h2>
+          <p>
+            I'm pursuing B.Tech in Computer Science at Dronacharya College of Engineering (2023-2027), maintaining a CGPA of 8.7.
+            My focus is where software engineering meets data - building things that are fast, measurable, and actually useful.
+          </p>
+          <p>
+            I'm comfortable writing code, querying databases, working inside enterprise systems like SAP ERP, and shipping
+            deployed products. My last build was a browser-based AI fitness tracker used entirely hands-free.
+          </p>
+        </article>
+
+        <aside class="stat-card reveal reveal-delay-1">
+          <p class="section-label">Snapshot</p>
+          <div class="stat-list">
+            <div>
+              <span>CGPA</span>
+              <strong>8.7</strong>
+            </div>
+            <div>
+              <span>Experience</span>
+              <strong>ERP Analytics</strong>
+            </div>
+            <div>
+              <span>Deployed</span>
+              <strong>Smart Gym AI</strong>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-number">02</p>
+          <h2>What I Work With</h2>
+        </div>
+
+        <div class="skills-pill-grid reveal reveal-delay-1">
+          <span>Java</span>
+          <span>Python</span>
+          <span>SQL</span>
+          <span>JavaScript</span>
+          <span>C/C++</span>
+          <span>SAP ERP</span>
+          <span>MediaPipe</span>
+          <span>Selenium</span>
+          <span>Power BI</span>
+          <span>Git</span>
+          <span>Excel</span>
+          <span>Web Speech API</span>
+          <span>Oracle Procurement Cloud</span>
+        </div>
+
+        <div class="skills-card-grid">
+          <article class="skill-category-card reveal">
+            <p class="section-label">Languages</p>
+            <h3>Development</h3>
+            <p>Java, Python, SQL, JavaScript, C/C++</p>
+          </article>
+          <article class="skill-category-card reveal reveal-delay-1">
+            <p class="section-label">Libraries &amp; Tools</p>
+            <h3>Implementation</h3>
+            <p>MediaPipe, Selenium, Power BI, Git, Excel, Web Speech API</p>
+          </article>
+          <article class="skill-category-card reveal reveal-delay-2">
+            <p class="section-label">Enterprise Systems</p>
+            <h3>Business Workflow</h3>
+            <p>SAP ERP, Oracle Procurement Cloud</p>
+          </article>
+          <article class="skill-category-card reveal">
+            <p class="section-label">Core CS</p>
+            <h3>Foundations</h3>
+            <p>Data Structures &amp; Algorithms, Object-Oriented Programming</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-number">03</p>
+          <h2>Experience</h2>
+          <p class="section-subtitle">Production-level analytics inside a live enterprise environment.</p>
+        </div>
+
+        <div class="experience-timeline reveal reveal-delay-1">
+          <article class="experience-entry-card">
+            <div class="experience-header">
+              <h3>ERP Data Analytics Intern</h3>
+              <span class="experience-dates">Jun 2025 – Jul 2025</span>
+            </div>
+            <p class="timeline-company">Super Circle Auto Limited, Haryana · On-Site</p>
+            <p class="experience-summary">
+              Worked directly with SAP ERP production data to improve planning visibility and reduce manual reporting overhead.
+              Converted raw operational data into clean, structured analysis used by the planning team.
+            </p>
+            <ul class="experience-list">
+              <li>Tracked 50+ production orders via SAP ERP PP/MM modules</li>
+              <li>Wrote 15+ SQL queries for extraction and transformation of production/inventory datasets</li>
+              <li>Reduced manual reporting effort by ~30% through structured query workflows</li>
+              <li>Built 3 Excel dashboards using Power Query and Pivot Tables analyzing 500+ daily orders</li>
+            </ul>
+            <div class="experience-tags">
+              <span>SAP ERP</span>
+              <span>SQL</span>
+              <span>Power Query</span>
+              <span>Excel</span>
+              <span>Power BI</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-number">04</p>
+          <h2>Featured Project</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="feature-card project-hero-card reveal">
+            <div class="project-top-row">
+              <div>
+                <h3>Smart Gym AI</h3>
+                <p class="project-subtitle">Real-time AI fitness tracker in the browser</p>
+              </div>
+              <a class="button button-primary project-demo-link" href="https://smart-gym-ai-1.onrender.com/" target="_blank" rel="noreferrer">Live Demo ↗</a>
+            </div>
+
+            <p class="project-description">
+              Built and deployed a browser-based fitness tracker using MediaPipe Pose for real-time joint angle detection.
+              Supports 6 exercises with hands-free voice control via Web Speech API - no app download needed, runs entirely in-browser.
+            </p>
+
+            <div class="project-tags">
+              <span>MediaPipe Pose</span>
+              <span>JavaScript</span>
+              <span>Web Speech API</span>
+              <span>Render</span>
+              <span>Rep Counting</span>
+              <span>atan2 Joint Angles</span>
+            </div>
+          </article>
+
+          <article class="content-card project-features-card reveal reveal-delay-1">
+            <p class="section-label">Key Features</p>
+            <ul class="project-feature-list">
+              <li>Supports 6 exercises: Bicep Curl, Squat, Push-up, Shoulder Press, Lunge, Plank</li>
+              <li>Joint angle calculation using atan2 with configurable thresholds</li>
+              <li>Voice commands: start/stop, switch exercise, query rep count</li>
+              <li>Deployed on Render - zero local setup</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-number">05</p>
+          <h2>Education</h2>
+        </div>
+
+        <article class="content-card education-card reveal reveal-delay-1">
+          <div class="education-block">
+            <h3>B.Tech – Computer Science &amp; Engineering</h3>
+            <p>Dronacharya College of Engineering, Gurugram University</p>
+            <p>2023 – 2027 (Expected)</p>
+            <p>CGPA: 8.7 / 10 (till 5th Semester)</p>
+          </div>
+
+          <div class="education-rows">
+            <div class="education-row">
+              <span>Grade 12</span>
+              <span>Bal Bharti School, Bahadurgarh</span>
+              <strong>91.8%</strong>
+            </div>
+            <div class="education-row">
+              <span>Grade 10</span>
+              <span>Bal Bharti School, Bahadurgarh</span>
+              <strong>93.8%</strong>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-number">06</p>
+          <h2>Certifications</h2>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card reveal">
+            <h3>Selenium WebDriver with Java</h3>
+            <p>Udemy</p>
+          </article>
+          <article class="cert-card reveal reveal-delay-1">
+            <h3>Introduction to Generative AI</h3>
+            <p>Infosys</p>
+          </article>
+          <article class="cert-card reveal reveal-delay-2">
+            <h3>Industry 4.0 Technologies</h3>
+            <p>Edunet</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <article class="contact-card reveal">
+          <h2>Let's build something together.</h2>
+          <p>Feel free to reach out for collaborations, projects, or just a conversation.</p>
+          <div class="contact-links">
+            <a href="mailto:divyanshchugh500@gmail.com">divyanshchugh500@gmail.com</a>
+            <a href="tel:+918607864636">+91 8607864636</a>
+            <a href="https://www.linkedin.com/in/divyansh-chugh16/" target="_blank" rel="noreferrer">linkedin.com/in/divyansh-chugh16</a>
+            <a href="https://github.com/divyanshchugh5" target="_blank" rel="noreferrer">github.com/divyanshchugh5</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Built by Divyansh Chugh · 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
